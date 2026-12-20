@@ -20,6 +20,7 @@ lb config noauto \
     --binary-images iso-hybrid \
     --debian-installer live \
     --archive-areas "main contrib non-free non-free-firmware" \
+    --security false \
     --bootappend-live "boot=live components username=vibian locales=tr_TR.UTF-8 keyboard-layouts=tr timezone=Europe/Istanbul" \
     --iso-application "Vibian" \
     --iso-publisher "Vibian Project" \
