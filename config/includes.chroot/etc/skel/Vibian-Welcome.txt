@@ -1,0 +1,7 @@
+Vibian 0.1
+Debian Stable with the XFCE desktop.
+
+Live session account: vibian
+The live session logs in automatically.
+
+Use the Debian Installer entry in the applications menu to install Vibian.
