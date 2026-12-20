@@ -1,0 +1,13 @@
+task-xfce-desktop
+live-boot
+live-config
+live-config-systemd
+debian-installer-launcher
+firefox-esr
+network-manager
+network-manager-gnome
+mousepad
+xfce4-terminal
+xfce4-whiskermenu-plugin
+thunar-archive-plugin
+firmware-linux
