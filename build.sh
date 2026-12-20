@@ -13,6 +13,14 @@ if ! command -v lb >/dev/null 2>&1; then
     exit 1
 fi
 
+LB_LINUX_IMAGE_SCRIPT="/usr/lib/live/build/lb_chroot_linux-image"
+if [[ -f "$LB_LINUX_IMAGE_SCRIPT" ]]; then
+    sed -i \
+        -e 's|${LB_PARENT_MIRROR_CHROOT}/dists/${LB_PARENT_DISTRIBUTION}/Contents-|${LB_PARENT_MIRROR_CHROOT}/dists/${LB_PARENT_DISTRIBUTION}/main/Contents-|g' \
+        -e 's|${LB_MIRROR_CHROOT}/dists/${LB_DISTRIBUTION}/Contents-|${LB_MIRROR_CHROOT}/dists/${LB_DISTRIBUTION}/main/Contents-|g' \
+        "$LB_LINUX_IMAGE_SCRIPT"
+fi
+
 lb config noauto \
     --mode debian \
     --distribution stable \
